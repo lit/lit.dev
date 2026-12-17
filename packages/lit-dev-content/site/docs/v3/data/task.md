@@ -220,6 +220,8 @@ The simplest and most common API to use to render a task is `task.render()`, sin
 - `complete(value)`
 - `error(err)`
 
+If you omit the callback for the current status, `task.render()` returns `undefined`, so Lit renders nothing in that position. To show the same content for `initial` and `pending`, pass the same function for both: `task.render({initial: showLoading, pending: showLoading})`.
+
 You can use `task.render()` inside a Lit `render()` method to render templates based on the task status:
 
 ```ts
