@@ -96,7 +96,7 @@ disconnectedCallback() {
 }
 ```
 
-See the MDN documentation on using custom elements [lifecycle callbacks](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements#Using_the_lifecycle_callbacks) for more information on `connectedCallback` and `disconnectedCallback`.
+See the MDN documentation on using custom elements [lifecycle callbacks](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_custom_elements#custom_element_lifecycle_callbacks) for more information on `connectedCallback` and `disconnectedCallback`.
 
 ### Optimizing for performance
 
